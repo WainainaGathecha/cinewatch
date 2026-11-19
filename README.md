@@ -19,6 +19,19 @@ The goal of this project is to develop an application that fetches data from a d
 - Every change that affects functions in whole has to be done in it's own branch
 - New concepts should be understood first before proceeding with baseless implementation
 
+## Running locally
+
+Use Node.js 20.19+ (or 22.12+), as required by the current Vite version.
+Movie data is loaded from TMDB. Copy `.env.example` to `.env`, replace
+`your_key_here` with your TMDB API key, then start or restart the Vite dev server:
+
+```sh
+cp .env.example .env
+npm run dev
+```
+
+The `.env` file is git-ignored and should not be committed.
+
 ### Conventional Commit structure
 
 - feat - a new feature
