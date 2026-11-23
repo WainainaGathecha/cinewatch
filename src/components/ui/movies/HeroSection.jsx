@@ -13,13 +13,13 @@ export default function HeroSection() {
 
     if (isLoading) {
         return (
-            <section className="relative h-[85vh] flex items-center justify-center bg-surface animate-pulse" />
+            <section className="relative h-[50vh] flex items-center justify-center bg-surface animate-pulse" />
         );
     }
 
     if (error || !movie) {
         return (
-            <section className="relative h-[85vh] w-full flex items-center justify-center">
+            <section className="relative h-[50vh] w-full flex items-center justify-center">
                 <p className="text-on-surface-variant">
                     Couldn't load featured movie
                 </p>
@@ -28,7 +28,7 @@ export default function HeroSection() {
     }
 
     return (
-        <section className="relative h-[85vh] w-full overflow-hidden">
+        <section className="relative h-[50vh] w-full overflow-hidden">
             {/* Background image + gradient */}
             <div className="absolute inset-0 z-0 flex items-center justify-center">
                 <div 

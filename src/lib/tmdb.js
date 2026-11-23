@@ -4,7 +4,7 @@ const BASE_URL = "https://api.themoviedb.org/3";
 async function tmdbFetch(path, params = {}) {
     if (!API_KEY) {
         throw new Error(
-            "Missing VITE_TMDB_API_KEY. Copy .env.example to .env, add your TMDB API key, and restart the dev server."
+            "Missing VITE_TMDB_API_KEY. Add your TMDB API key, and restart the dev server."
         );
     }
 
