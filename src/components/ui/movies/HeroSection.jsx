@@ -13,7 +13,7 @@ export default function HeroSection() {
 
     if (isLoading) {
         return (
-            <section className="relative h-[85vh] w-full bg-surface animate-pulse" />
+            <section className="relative h-[85vh] flex items-center justify-center bg-surface animate-pulse" />
         );
     }
 
@@ -30,7 +30,7 @@ export default function HeroSection() {
     return (
         <section className="relative h-[85vh] w-full overflow-hidden">
             {/* Background image + gradient */}
-            <div className="absolute inset-0 z-0">
+            <div className="absolute inset-0 z-0 flex items-center justify-center">
                 <div 
                     className="w-full h-full bg-cover bg-center"
                     style={{ backgroundImage: `url(https://image.tmdb.org/t/p/w1280${movie.backdrop_path})` }}
