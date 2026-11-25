@@ -44,7 +44,7 @@ export default function SearchPage() {
 
     return(
         <div className="px-4 pt-4">
-            <div className="relative group">
+            <div className="relative group flex items-center w-65 mx-auto justify-center">
                 <Search className="absolute left-4 top-1/2 -translate-y-1/2 text-on-surface-variant transition-colors group-focus-within:text-primary" size={20}/>
                 <input
                     type="text"
