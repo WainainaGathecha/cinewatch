@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import {Menu, CircleUserRound } from  "lucide-react";
 
 export default function Navbar() {
@@ -8,9 +9,15 @@ export default function Navbar() {
                     <Menu size={24} />
                 </button> */}
 
-                <h1 className="font-display text-3xl tracking-wide text-primary">
-                    Cinewatch
-                </h1>
+               <Link to="/" aria-label="Cinewatch homepage">
+                    <button
+                        onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+                        className="font-display text-3xl tracking-wide text-primary">
+                        Cinewatch
+                    </button>
+
+                    
+                </Link>
 
                 {/* <button className="text-primary hover:opacity-80 active:scale-95 transition-all duration-200">
                     <CircleUserRound size={24} />
