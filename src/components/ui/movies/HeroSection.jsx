@@ -28,7 +28,7 @@ export default function HeroSection() {
     }
 
     return (
-        <section className="relative h-[65vh] w-full overflow-hidden ml-5 mr-5">
+        <section className="relative h-[85vh] w-full overflow-hidden ml-5 mr-5">
             {/* Background image + gradient */}
             <div className="absolute inset-0 z-0 flex items-center justify-center">
                 <div 
