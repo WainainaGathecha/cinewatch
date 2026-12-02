@@ -24,4 +24,16 @@ a. Layout breaks on mobile:
 - hero section poster overflows
 - body width is inconsistent on varrying sections - potentially affected by overflowing hero poster
 - movie grid has uneven x padding and/or movie posters are not centered
-- 
+
+**Fix**
+- Change container overflow property to clip with no success - next investigate skeleton overflow properties
+- Skeleton properties are stable
+- Inspect body width style - no success
+- Inspct hero section margin properties - success - fix: remove margin properties from mobile
+
+b. hero section poster clips the leftmost part of the poster
+
+**Fix**
+1. Center the poster
+
+- inspect bg properties - fix: implement object center properties on mobile
