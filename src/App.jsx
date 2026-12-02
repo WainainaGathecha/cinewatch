@@ -5,6 +5,7 @@ import HomePage from './pages/HomePage';
 import SearchPage from './pages/SearchPage';
 import MovieDetailsPage from './pages/MovieDetailsPage';
 import BottomNavBar from './components/ui/layout/BottomNav';
+import MovieGridPage from './pages/MovieGridPage';
 
 function App() {
     return (
@@ -16,6 +17,7 @@ function App() {
                     <Route path='/' element={<HomePage />}></Route>
                     <Route path='/search' element={<SearchPage />}></Route>
                     <Route path="/movie/:id" element={<MovieDetailsPage />}></Route>
+                    <Route path="/movies/:category" element={<MovieGridPage />}></Route>
                 </Routes>
             </main>
             <BottomNavBar />

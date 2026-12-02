@@ -27,7 +27,7 @@ export default function MovieDetailsPage() {
 
     return (
         <div>
-            <div className="relative h-[65vh] w-full">
+            <div className="relative h-[77vh] w-full">
                 <img src={`https://image.tmdb.org/t/p/w1280${movie.backdrop_path}`} alt={movie.title} className="w-full h-full object-cover" />
                 <div className="absolute inset-0 bg-gradient-to-t from-surface via-surface/40 to-transparent"></div>
             </div>
