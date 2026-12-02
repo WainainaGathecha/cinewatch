@@ -1,6 +1,12 @@
-# Features
+# CineWatch Features
 
 ## 1. Movie Grid
+
+### Features
+
+1. Dynamic grid layout
+2. Hover Animations
+3. Explore movie card
 
 ### Bugs
 
@@ -34,8 +40,7 @@
 
 - replace movie card fixed width to inherit from the parent - success
 
-#### e. movie grid movies unclickable
-
+#### e. broken explore card button
 
 ## Suggested Features
 
@@ -45,4 +50,3 @@
 4. Discovery section
 5. Dynamic Movie card hover animation
 6. Taste-based discovery engine
-
