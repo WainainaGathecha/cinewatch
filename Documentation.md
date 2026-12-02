@@ -10,8 +10,6 @@ The primary objective for this product is an effective movie recommendation engi
 
 ## Movie Grid
 
-**Features**
-
 - see all button takes user to the full category movie grid
 - one grid to display all categories
 - scalable without duplicating components
@@ -48,3 +46,12 @@ The primary objective for this product is an effective movie recommendation engi
 ### d. horrizontal movie card layout breaks out of proportion
 
 - replace movie card fixed width to inherit from the parent - success
+
+### e. movie grid movies unclickable
+
+## Planned Features
+
+1. Top Rated section
+2. Now Playing section
+3. Upcoming section
+4. Discovery section
