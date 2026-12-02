@@ -1,23 +1,10 @@
-# Cinewatch Documentation
+# Features
 
-The primary objective for this product is an effective movie recommendation engine.
+## 1. Movie Grid
 
-## Key Metrics
+### Bugs
 
-- Users find movies in 3 clicks
-- zero decision fatigue
-- taste based discovery engine
-
-## Movie Grid
-
-- see all button takes user to the full category movie grid
-- one grid to display all categories
-- scalable without duplicating components
-- placeholder poster
-
-## Bugs
-
-### a. Layout breaks on mobile:
+#### a. Layout breaks on mobile:
 
 - hero section poster overflows
 - body width is inconsistent on varrying sections - potentially affected by overflowing hero poster
@@ -29,29 +16,33 @@ The primary objective for this product is an effective movie recommendation engi
 - Inspect body width style - no success
 - Inspct hero section margin properties - success - fix: remove margin properties from mobile
 
-### b. hero section poster clips the leftmost part of the poster
+#### b. hero section poster clips the leftmost part of the poster
 
 **Fix**
 1. Center the poster
 
 - inspect bg properties - fix: implement object center properties on mobile
 
-### c. moviegrid content layout keeps breaking on different screens
+#### c. moviegrid content layout keeps breaking on different screens
 
 - change grid column to auto-fill - fail
 - change movieCard dimensions - replace w-40 to w-full 
     - success - movie grid is responsive and cards fit
     - fail - breaks movie section card layout
 
-### d. horrizontal movie card layout breaks out of proportion
+#### d. horrizontal movie card layout breaks out of proportion
 
 - replace movie card fixed width to inherit from the parent - success
 
-### e. movie grid movies unclickable
+#### e. movie grid movies unclickable
 
-## Planned Features
+
+## Suggested Features
 
 1. Top Rated section
 2. Now Playing section
 3. Upcoming section
 4. Discovery section
+5. Dynamic Movie card hover animation
+6. Taste-based discovery engine
+
