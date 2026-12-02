@@ -1,6 +1,6 @@
 import { useQuery } from "@tanstack/react-query"
 import { Play, Plus, Star} from "lucide-react";
-import { getTrendingMovies } from "@/lib/tmdb";
+import { getTrendingMovies } from "@/lib/tmdb";   
 import { Link } from "react-router-dom";
 
 export default function HeroSection() {
@@ -28,14 +28,15 @@ export default function HeroSection() {
     }
 
     return (
-        <section className="relative h-[77vh] w-full overflow-hidden ml-5 mr-5">
+        <section className="relative h-[77vh] w-full overflow-clip md:ml-5 md:mr-5">
             {/* Background image + gradient */}
             <div className="absolute inset-0 z-0 flex items-center justify-center">
-                <div 
-                    className="w-full h-full bg-cover bg-center"
-                    style={{ backgroundImage: `url(https://image.tmdb.org/t/p/w1280${movie.backdrop_path})` }}
+                <img 
+                    className="w-full h-full object-cover object-[50%_center] md:object-right"
+                    src={`https://image.tmdb.org/t/p/w1280${movie.backdrop_path}` }
+                    alt={movie.title}
                 />
-                <div className="absolute inset-0 bg-linear-to-t from-surface via-surface/50 to-transparent" />
+                
             </div>
 
             {/* Content */}
