@@ -25,15 +25,23 @@ export default function MovieGridPage() {
     if (isLoading) return <p>Loading movies...</p>;
 
     return (
-        <section className="px-4 py-8">
+        <section className="mx-auto max-w-7xl py-6 px-4">
             <h1 className="font-display text-2xl text-primary mb-6">
                 {categories[category]}
             </h1>
-            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-5">
+
+            <div className="grid grid-cols-[repeat(auto-fill,minmax(140px,1fr))] gap-4">
                 {movies?.map(movie => (
-                    <MovieCard key={movie.id} title={movie.title} rating={movie.vote_average.toFixed(1)} posterUrl={
-                        movie.poster_path ? `https://image.tmdb.org/t/p/w500${movie.poster_path}` : "/placeholder-poster.png"
-                    } />
+                    <MovieCard 
+                        key={movie.id} 
+                        title={movie.title} 
+                        rating={movie.vote_average.toFixed(1)} 
+                        posterUrl={
+                            movie.poster_path 
+                                ? `https://image.tmdb.org/t/p/w500${movie.poster_path}` 
+                                : "/placeholder-poster.png"
+                        } 
+                    />
                 ))}
 
             </div>

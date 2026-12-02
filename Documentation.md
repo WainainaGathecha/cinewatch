@@ -19,7 +19,7 @@ The primary objective for this product is an effective movie recommendation engi
 
 ## Bugs
 
-a. Layout breaks on mobile:
+### a. Layout breaks on mobile:
 
 - hero section poster overflows
 - body width is inconsistent on varrying sections - potentially affected by overflowing hero poster
@@ -31,9 +31,20 @@ a. Layout breaks on mobile:
 - Inspect body width style - no success
 - Inspct hero section margin properties - success - fix: remove margin properties from mobile
 
-b. hero section poster clips the leftmost part of the poster
+### b. hero section poster clips the leftmost part of the poster
 
 **Fix**
 1. Center the poster
 
 - inspect bg properties - fix: implement object center properties on mobile
+
+### c. moviegrid content layout keeps breaking on different screens
+
+- change grid column to auto-fill - fail
+- change movieCard dimensions - replace w-40 to w-full 
+    - success - movie grid is responsive and cards fit
+    - fail - breaks movie section card layout
+
+### d. horrizontal movie card layout breaks out of proportion
+
+- replace movie card fixed width to inherit from the parent - success
