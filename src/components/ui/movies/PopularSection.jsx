@@ -23,7 +23,7 @@ export default function PopularSection() {
 
             <div className="flex gap-4 overflow-x-auto scroll-hide px-4">
                 {movies.map((movie) => (
-                    <Link key={movie.id} to={`/movie/${movie.id}`}>
+                    <Link key={movie.id} to={`/movie/${movie.id}`} className="w-40 shrink-0">
                         <MovieCard
                             key={movie.id}
                             title={movie.title}
