@@ -51,3 +51,23 @@ export async function getMovieDetails(id) {
         append_to_response: "credits",
     });
 }
+
+// moviegrid
+export async function getMoviesByCategory(category, page = 1) {
+    const endpoints = {
+        popular: "/movie/popular",
+        top_rated: "/movie/top_rated",
+        now_playing: "/movie/now_playing",
+        upcoming: "/movie/upcoming",
+        trending: "/trending/movie/week",
+    };
+
+    const endpoint = endpoints[category];
+
+    if (!endpoint) {
+        throw new Error("Invalid movie Category");
+    }
+
+    const data = await tmdbFetch(endpoint, { page });
+    return data.results;
+}
