@@ -17,3 +17,11 @@ The primary objective for this product is an effective movie recommendation engi
 - scalable without duplicating components
 - placeholder poster
 
+## Bugs
+
+a. Layout breaks on mobile:
+
+- hero section poster overflows
+- body width is inconsistent on varrying sections - potentially affected by overflowing hero poster
+- movie grid has uneven x padding and/or movie posters are not centered
+- 
