@@ -26,7 +26,7 @@ export default function MovieGridPage() {
 
     return (
         <section className="mx-auto max-w-7xl py-6 px-4">
-            <h1 className="font-display text-2xl text-primary mb-6">
+            <h1 className="flex items-center justify-center font-display text-2xl text-primary mb-4 ">
                 {categories[category]}
             </h1>
 
