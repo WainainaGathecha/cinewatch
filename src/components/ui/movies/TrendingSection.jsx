@@ -18,9 +18,9 @@ export default function TrendingSection() {
         <section className="mt-8">
             <div className="flex justify-between items-end px-4 mb-4">
                 <h3 className="font-display text-xl text-primary">Trending</h3>
-                <a href="#" className="text-xs text-primary uppercase tracking-wider">
+                <Link to="/movies/trending" className="text-xs text-primary uppercase tracking-wide hover:underline">
                     See All
-                </a>
+                </Link>
             </div>
 
             <div className="flex gap-4 overflow-x-auto scroll-hide px-4">            
