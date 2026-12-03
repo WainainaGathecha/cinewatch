@@ -58,9 +58,9 @@ export default function MovieDetailsPage() {
                 </p>
 
                 {director && (
-                    <p className="mt-4 text-sm">
-                        <span className="text-on-surface-variant">
-                            Director:
+                    <p className="mt-4 text-sm flex items-center gap-2 text-on-surface-variant">
+                        <span className="font-semibold">
+                            Director: 
                         </span>
                         {director.name}
                     </p>

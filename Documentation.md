@@ -44,6 +44,15 @@
 
 - wrap MovieCard in a link that points to movie description page
 
+## 2. Movie Description page
+
+### Bugs
+
+#### a. inadequate space between director and person name
+
+- add right padding to title - success - NB: not the best solution - trade off - manually move elements
+- turn container into a flex item and add gap - success
+
 ## Suggested Features
 
 1. Top Rated section
@@ -52,3 +61,4 @@
 4. Discovery section
 5. Taste-based discovery engine
 6. Back navigation 
+7. View trailer
