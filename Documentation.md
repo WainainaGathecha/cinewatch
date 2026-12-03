@@ -1,25 +1,16 @@
-# Cinewatch Documentation
+# CineWatch Features
 
-The primary objective for this product is an effective movie recommendation engine.
+## 1. Movie Grid
 
-## Key Metrics
+### Features
 
-- Users find movies in 3 clicks
-- zero decision fatigue
-- taste based discovery engine
+1. Dynamic grid layout
+2. Hover Animations
+3. Explore movie card
 
-## Movie Grid
+### Bugs
 
-**Features**
-
-- see all button takes user to the full category movie grid
-- one grid to display all categories
-- scalable without duplicating components
-- placeholder poster
-
-## Bugs
-
-### a. Layout breaks on mobile:
+#### a. Layout breaks on mobile:
 
 - hero section poster overflows
 - body width is inconsistent on varrying sections - potentially affected by overflowing hero poster
@@ -31,20 +22,61 @@ The primary objective for this product is an effective movie recommendation engi
 - Inspect body width style - no success
 - Inspct hero section margin properties - success - fix: remove margin properties from mobile
 
-### b. hero section poster clips the leftmost part of the poster
+#### b. hero section poster clips the leftmost part of the poster
 
 **Fix**
 1. Center the poster
 
 - inspect bg properties - fix: implement object center properties on mobile
 
-### c. moviegrid content layout keeps breaking on different screens
+#### c. moviegrid content layout keeps breaking on different screens
 
 - change grid column to auto-fill - fail
 - change movieCard dimensions - replace w-40 to w-full 
     - success - movie grid is responsive and cards fit
     - fail - breaks movie section card layout
 
-### d. horrizontal movie card layout breaks out of proportion
+#### d. horrizontal movie card layout breaks out of proportion
 
 - replace movie card fixed width to inherit from the parent - success
+
+#### e. broken explore card button
+
+- wrap MovieCard in a link that points to movie description page
+
+## 2. Movie Description page
+
+### Bugs
+
+#### a. inadequate space between director and person name
+
+- add right padding to title - success - NB: not the best solution - trade off - manually move elements
+- turn container into a flex item and add gap - success
+
+## 3. Now Playing
+
+- add API function to tmdb.js
+- add NowPlaying.jsx
+- add NowPlaying to homepage
+- reorder sections
+- shrink section movie cards
+
+### Bugs
+
+#### a. now playing failed to display on homepage
+
+- inspect API - TMDB's response unwrapping is in the caller instead of the function itself
+
+**Fix**
+
+- move the unwrapping of TMDB's response from the caller into the function itself
+
+## Suggested Features
+
+1. Top Rated section
+2. Now Playing section
+3. Upcoming section
+4. Discovery section
+5. Taste-based discovery engine
+6. Back navigation 
+7. View trailer

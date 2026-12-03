@@ -1,4 +1,4 @@
-import { useParams } from "react-router-dom";
+import { Link, useParams } from "react-router-dom";
 import { useQuery } from "@tanstack/react-query";
 import { getMoviesByCategory } from "@/lib/tmdb";
 import MovieCard from "@/components/ui/movies/MovieCard";
@@ -26,22 +26,27 @@ export default function MovieGridPage() {
 
     return (
         <section className="mx-auto max-w-7xl py-6 px-4">
-            <h1 className="font-display text-2xl text-primary mb-6">
+            <h1 className="flex items-center justify-center font-display text-2xl text-primary mb-4 ">
                 {categories[category]}
             </h1>
 
             <div className="grid grid-cols-[repeat(auto-fill,minmax(140px,1fr))] gap-4">
                 {movies?.map(movie => (
-                    <MovieCard 
-                        key={movie.id} 
-                        title={movie.title} 
-                        rating={movie.vote_average.toFixed(1)} 
-                        posterUrl={
+                    <Link
+                        key={movie.id}
+                        to={`/movie/${movie.id}`}
+                        className="block"
+                    >
+                        <MovieCard 
+                            title={movie.title} 
+                            rating={movie.vote_average.toFixed(1)} 
+                            posterUrl={
                             movie.poster_path 
                                 ? `https://image.tmdb.org/t/p/w500${movie.poster_path}` 
                                 : "/placeholder-poster.png"
-                        } 
-                    />
+                            } 
+                            />
+                    </Link>
                 ))}
 
             </div>

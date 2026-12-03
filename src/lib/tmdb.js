@@ -22,6 +22,7 @@ async function tmdbFetch(path, params = {}) {
     return response.json();
 }
 
+// popular movies
 export async function getPopularMovies() {
     const data = await tmdbFetch("/movie/popular", {
         language: "en-US",
@@ -30,11 +31,24 @@ export async function getPopularMovies() {
     return data.results;
 }
 
+// trending movies
 export async function getTrendingMovies() {
     const data = await tmdbFetch("/trending/movie/day");
     return data.results;
 }
 
+// now playing
+export async function getNowPlayingMovies() {
+    const data = await tmdbFetch("/movie/now_playing", {
+        language: "en-US",
+        page: 1,
+        region: "KE",
+    });
+
+    return data.results;
+}
+
+//  search movies
 export async function searchMovies(query) {
     const data = await tmdbFetch("/search/movie", {
         query,
