@@ -53,6 +53,24 @@
 - add right padding to title - success - NB: not the best solution - trade off - manually move elements
 - turn container into a flex item and add gap - success
 
+## 3. Now Playing
+
+- add API function to tmdb.js
+- add NowPlaying.jsx
+- add NowPlaying to homepage
+- reorder sections
+- shrink section movie cards
+
+### Bugs
+
+#### a. now playing failed to display on homepage
+
+- inspect API - TMDB's response unwrapping is in the caller instead of the function itself
+
+**Fix**
+
+- move the unwrapping of TMDB's response from the caller into the function itself
+
 ## Suggested Features
 
 1. Top Rated section
