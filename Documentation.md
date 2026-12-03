@@ -42,11 +42,13 @@
 
 #### e. broken explore card button
 
+- wrap MovieCard in a link that points to movie description page
+
 ## Suggested Features
 
 1. Top Rated section
 2. Now Playing section
 3. Upcoming section
 4. Discovery section
-5. Dynamic Movie card hover animation
-6. Taste-based discovery engine
+5. Taste-based discovery engine
+6. Back navigation 
