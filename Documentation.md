@@ -80,3 +80,5 @@
 5. Taste-based discovery engine
 6. Back navigation 
 7. View trailer
+8. Explore actors and directors
+9. You might also like "" based on ""
