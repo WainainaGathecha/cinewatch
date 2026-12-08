@@ -1,5 +1,17 @@
 # CineWatch Features
 
+## Suggested Features
+
+1. Top Rated section
+2. Now Playing section
+3. Upcoming section
+4. Discovery section
+5. Taste-based discovery engine
+6. Back navigation 
+7. View trailer
+8. Explore actors and directors
+9. You might also like "" based on ""
+
 ## 1. Movie Grid
 
 ### Features
@@ -71,14 +83,16 @@
 
 - move the unwrapping of TMDB's response from the caller into the function itself
 
-## Suggested Features
+## 4. Hero Section
 
-1. Top Rated section
-2. Now Playing section
-3. Upcoming section
-4. Discovery section
-5. Taste-based discovery engine
-6. Back navigation 
-7. View trailer
-8. Explore actors and directors
-9. You might also like "" based on ""
+Highlights the first movie returned by TMDB's daily trending list. It uses that movie's backdrop as a full-width background and overlays its trending label, rating, rating, title, overview and an Explore Movie Link to the details page. 
+
+While the movie data loads, the section shows a placeholder; if loading fails or the list is empty, it displays an error message.
+
+**Bugs** 
+
+Because the featured movie changes with TMDB's trending results, the background image can vary therefore resulting in unreadable movie details.
+
+**Fix**
+
+A dark gradient behind the content will help keep the text readable across different posters.
