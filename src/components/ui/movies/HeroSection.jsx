@@ -37,6 +37,23 @@ export default function HeroSection() {
                     alt={movie.title}
                 />
                 
+                <div
+                    className="absolute inset-0"
+                    style={{
+                        backgroundImage:
+                            "linear-gradient(to top, #131313 0%, rgba(19,19,19,0.75) 35%, rgba(19,19,19,0) 80%)",
+                    }}
+                />
+
+                {/* Left fade (desktop only) */}
+                <div
+                    className="absolute inset-0 hidden md:block"
+                    style={{
+                        backgroundImage:
+                            "linear-gradient(to right, rgba(19,19,19,0.85) 0%, rgba(19,19,19,0.3) 40%, rgba(19,19,19,0) 70%)",
+                    }}
+                />
+                
             </div>
 
             {/* Content */}
@@ -64,9 +81,9 @@ export default function HeroSection() {
                         <Play size={20} fill="currentColor" />
                         Explore Movie
                     </Link>
-                    <button className="w-12 h-12 bg-black/40 backdrop-blur-md rounded-lg flex items-center justify-center active:scale-[0.98] transition-transform">
+                    {/* <button className="w-12 h-12 bg-black/40 backdrop-blur-md rounded-lg flex items-center justify-center active:scale-[0.98] transition-transform">
                     <Plus size={20} />
-                    </button>
+                    </button> */}
                 </div>
             </div>
         </section>
