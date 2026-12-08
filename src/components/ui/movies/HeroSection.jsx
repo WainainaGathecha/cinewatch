@@ -64,9 +64,9 @@ export default function HeroSection() {
                         <Play size={20} fill="currentColor" />
                         Explore Movie
                     </Link>
-                    <button className="w-12 h-12 bg-black/40 backdrop-blur-md rounded-lg flex items-center justify-center active:scale-[0.98] transition-transform">
+                    {/* <button className="w-12 h-12 bg-black/40 backdrop-blur-md rounded-lg flex items-center justify-center active:scale-[0.98] transition-transform">
                     <Plus size={20} />
-                    </button>
+                    </button> */}
                 </div>
             </div>
         </section>
