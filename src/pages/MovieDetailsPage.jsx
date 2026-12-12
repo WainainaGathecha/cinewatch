@@ -1,15 +1,25 @@
 import { useParams } from "react-router-dom";
 import { useQuery } from "@tanstack/react-query";
-import { Star } from "lucide-react";
-import { getMovieDetails } from "@/lib/tmdb";
+import { Star, Play } from "lucide-react";
+import { getMovieDetails, getMovieVideos } from "@/lib/tmdb";
 
 export default function MovieDetailsPage() {
     const {id} = useParams();
+
+    // fetch movie details
     const {data:movie, isLoading, error} = useQuery({
         queryKey:["movie", id],
         queryFn: () => getMovieDetails(id),
     });
 
+    // fetch movie videos
+    const { data: videos } = useQuery({
+        queryKey: ["movie", id, "videos"],
+        queryFn: () => getMovieVideos(id),
+        enabled: Boolean(id),
+    });
+
+    // conditional returns
     if (isLoading) {
         return <div className="h-screen bg-surface animate-pulse" />
     }
@@ -24,6 +34,17 @@ export default function MovieDetailsPage() {
 
     const director = movie.credits.crew.find((person) => person.job === "Director");
     const topCast = movie.credits.cast.slice(0, 6);
+
+    const trailer = videos?.find(
+        (video) => 
+            video.site === "YouTube" &&
+            video.type === "Trailer" &&
+            video.official
+    ) || videos?.find(
+        (video) => 
+            video.site === "YouTube" &&
+            video.type === "Trailer"
+    );
 
     return (
         <div>
@@ -64,6 +85,18 @@ export default function MovieDetailsPage() {
                         </span>
                         {director.name}
                     </p>
+                )}
+
+                {trailer && (
+                    <a
+                        href={`https://www.youtube.com/watch?v=${trailer.key}`}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-2 rounded-lg bg-primary-container px-4 py-2 text-sm font-semibold mt-2"
+                    >
+                        <Play size={16} fill="currentColor" />
+                        Watch Trailer
+                    </a>
                 )}
 
                 <h2 className="text-lg font-semibold mt-6 mb-3 ">Cast</h2>

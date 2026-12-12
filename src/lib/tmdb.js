@@ -85,3 +85,10 @@ export async function getMoviesByCategory(category, page = 1) {
     const data = await tmdbFetch(endpoint, { page });
     return data.results;
 }
+
+// trailer
+
+export async function getMovieVideos(id) {
+    const data = await tmdbFetch(`/movie/${id}/videos`);
+    return data.results;
+}
