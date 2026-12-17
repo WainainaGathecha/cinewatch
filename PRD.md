@@ -177,3 +177,31 @@ Search and Discover should remain separate capabilities:
 - Discover is intended for users who know their preferences but do not necessarily know which movie they want.
 
 #### 4.2 Discovery Request Flow
+
+The expected process is:
+
+1. The user selects discovery criteria
+
+2. The application collects the selected values
+
+3. The values are translated into TMDB query parameters
+
+4. Cinewatch sends a request to /dicover/movie.
+
+5. TMDB returns a paginated collection of matching movies
+
+6. The application displays the results
+
+7. The user selects a movie
+
+8. Cinewatch retrieves the selected movie's details and videos.
+
+9. The preview area updates
+
+#### 4.3 API Request Sample
+
+The following is an illustrative request for science-fiction movies released within a specific period, with a minimum rating and maximum runtime.
+
+            /discover/movie
+            ?with_genres=878
+            &primary_release_date.gte=
